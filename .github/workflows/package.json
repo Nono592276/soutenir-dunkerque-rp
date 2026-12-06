@@ -1,0 +1,32 @@
+{
+  "name": "ets2-waze",
+  "version": "1.0.0",
+  "description": "GPS communautaire pour Euro Truck Simulator 2",
+  "main": "main.js",
+  "author": "ETS2 WAZE",
+  "license": "MIT",
+  "scripts": {
+    "start": "electron .",
+    "build": "electron-builder --win"
+  },
+  "devDependencies": {
+    "electron": "^40.0.0",
+    "electron-builder": "^26.0.0"
+  },
+  "dependencies": {
+    "leaflet": "^1.9.4"
+  },
+  "build": {
+    "appId": "com.ets2waze.desktop",
+    "productName": "ETS2 WAZE",
+    "directories": {
+      "output": "dist"
+    },
+    "win": {
+      "target": "nsis"
+    }
+  },
+  "allowScripts": {
+    "electron@40.10.6": true
+  }
+}
